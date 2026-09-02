@@ -1316,3 +1316,12 @@ The MVP may be released when:
 - Source terms and retrieval permissions are documented
 - Runbooks, ownership, and escalation paths are approved
 - Product owner signs off on known limitations and deferred scope
+
+
+## 24. Frontend attributes
+
+The UI follows the UNHCR visual identity: primary blue `#0072BC`, navy
+`#18375F`, white surfaces, neutral greys (`#666666` / `#CCCCCC` / `#E6E6E6`),
+and restrained accents (green `#00B398`, red `#EF4A60`, yellow `#FAEB00`).
+Type is `Proxima Nova → Lato → Arial`, with accessibility built in (skip link,
+semantic landmarks, focus rings, 44px targets, reduced-motion support).

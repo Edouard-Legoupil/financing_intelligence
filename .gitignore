@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Financing Intelligence runtime artifacts
+node_modules/
+apps/web/dist/
+*.tsbuildinfo
+data/*.db
+data/*.db-*
+data/artifacts/
+
+.codewhale/*
+.vscode/*

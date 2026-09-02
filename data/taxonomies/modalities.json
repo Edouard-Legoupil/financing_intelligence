@@ -1,0 +1,18 @@
+[
+  "bilateral",
+  "multilateral",
+  "core_funding",
+  "earmarked_funding",
+  "soft_earmarked",
+  "unearmarked",
+  "pooled_fund",
+  "grant",
+  "loan",
+  "concessional_loan",
+  "in_kind",
+  "technical_assistance",
+  "humanitarian",
+  "development",
+  "nexus",
+  "unknown"
+]
