@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Any
 
@@ -129,7 +129,7 @@ def deliver_for_event(
 
             ok = transport.send(channel, subscription, event)
             delivery.status = DeliveryStatus.DELIVERED if ok else DeliveryStatus.FAILED
-            delivery.delivered_at = datetime.utcnow() if ok else None
+            delivery.delivered_at = datetime.now(timezone.utc) if ok else None
             deliveries.append(delivery)
 
     return deliveries
